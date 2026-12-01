@@ -1,1 +1,1 @@
-{"id":"e99173f5f406104f5f56ce36ba88a92b","fullName":"smoke-suite.spec.js:128:3","name":"TC-008: Verify camera feed sections load on Cameras page","status":"passed","testResultsByEnv":{"default":"30e36f9a989685deb3bc412ad9674ae1"}}
+{"id":"e99173f5f406104f5f56ce36ba88a92b","fullName":"smoke-suite.spec.js:128:3","name":"TC-008: Verify camera feed sections load on Cameras page","status":"failed","testResultsByEnv":{"default":"7b5d0598babc8d6b947529949ba253be"}}

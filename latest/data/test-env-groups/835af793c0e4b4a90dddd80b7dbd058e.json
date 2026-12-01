@@ -1,1 +1,1 @@
-{"id":"835af793c0e4b4a90dddd80b7dbd058e","fullName":"smoke-suite.spec.js:116:3","name":"TC-007: Verify camera names are displayed on Cameras page","status":"passed","testResultsByEnv":{"default":"54a209998010a96f795cd225dd61e207"}}
+{"id":"835af793c0e4b4a90dddd80b7dbd058e","fullName":"smoke-suite.spec.js:116:3","name":"TC-007: Verify camera names are displayed on Cameras page","status":"failed","testResultsByEnv":{"default":"e595e9021d9529a354d453fe74c21928"}}
