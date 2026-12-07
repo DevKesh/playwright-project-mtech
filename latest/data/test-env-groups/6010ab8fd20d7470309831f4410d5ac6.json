@@ -1,1 +1,1 @@
-{"id":"6010ab8fd20d7470309831f4410d5ac6","fullName":"smoke-suite.spec.js:100:3","name":"TC-006: Verify all cameras are visible on Cameras page","status":"failed","testResultsByEnv":{"default":"0bf1a79cd76c01663fb656cb09c2a066"}}
+{"id":"6010ab8fd20d7470309831f4410d5ac6","fullName":"smoke-suite.spec.js:100:3","name":"TC-006: Verify all cameras are visible on Cameras page","status":"passed","testResultsByEnv":{"default":"2e416693b991cc89bd553395d3923df4"}}
