@@ -1,1 +1,1 @@
-{"id":"ad7c1c6b6c03fd603d5b784b78e6328f","fullName":"smoke-suite.spec.js:71:3","name":"TC-004: Navigate to Cameras page","status":"passed","testResultsByEnv":{"default":"c23f199683794f6853a97446ec98f0f2"}}
+{"id":"ad7c1c6b6c03fd603d5b784b78e6328f","fullName":"smoke-suite.spec.js:71:3","name":"TC-004: Navigate to Cameras page","status":"failed","testResultsByEnv":{"default":"d2e90845459e869d359aa1b5c8f9b4b8"}}
