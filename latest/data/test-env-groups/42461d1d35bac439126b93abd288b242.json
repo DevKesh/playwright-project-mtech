@@ -1,1 +1,1 @@
-{"id":"42461d1d35bac439126b93abd288b242","fullName":"smoke-suite.spec.js:57:3","name":"TC-003: Navigate to Devices page","status":"passed","testResultsByEnv":{"default":"ce91ac3738b80a11ed16f9a60a120287"}}
+{"id":"42461d1d35bac439126b93abd288b242","fullName":"smoke-suite.spec.js:57:3","name":"TC-003: Navigate to Devices page","status":"failed","testResultsByEnv":{"default":"efff578f65047eaf499a61ca40a06ef4"}}
